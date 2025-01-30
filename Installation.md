@@ -1,6 +1,4 @@
-### Installation
-
-1. Clone the repository
+### 1. Clone the repository
 
 ```bash
 cd ~/
@@ -8,7 +6,8 @@ cd ~/
 git clone https://github.com/felipevzps/dotfiles.git
 ```
 
-2. Download dependencies
+### 2. Download dependencies
+
 ```bash
 cd ~/
 
@@ -19,7 +18,8 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 https://github.com/BurntSushi/ripgrep
 ```
 
-3. Create symbolic links to the configuration files
+### 3. Create symbolic links to the configuration files
+
 ```bash
 cd ~/
 
