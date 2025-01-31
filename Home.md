@@ -1,5 +1,3 @@
-Welcome to my dotfiles!
-
 ### Table of Contents
 * [Installation](https://github.com/felipevzps/dotfiles/wiki/Installation)
 * [Arch Linux (Hyprland)](https://github.com/felipevzps/dotfiles/wiki/Arch-Linux-(Hyprland))
