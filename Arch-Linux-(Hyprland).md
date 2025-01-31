@@ -43,6 +43,3 @@ Welcome to my hyprland rice!
 
 #### wlogout
 ![](https://github.com/felipevzps/dotfiles/blob/main/images/wlogout.png)
-
-#### lock screen
-![]()
