@@ -22,3 +22,24 @@ Welcome to my hyprland rice!
 * research: [zotero](https://www.zotero.org/) with [better bibtex](https://retorque.re/zotero-better-bibtex/)
 
 ### Screenshots
+
+#### clean
+![]()
+
+#### fetch
+![]()
+
+#### browser
+![]()
+
+#### obsidian
+![]()
+
+#### zotero
+![]()
+
+#### wofi
+![]()
+
+#### lock screen
+![]()
