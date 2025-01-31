@@ -24,22 +24,25 @@ Welcome to my hyprland rice!
 ### Screenshots
 
 #### clean
-![]()
+![](https://github.com/felipevzps/dotfiles/blob/main/images/clean.png)
 
 #### fetch
-![]()
+![](https://github.com/felipevzps/dotfiles/blob/main/images/fetch.png)
 
 #### browser
-![]()
+![](https://github.com/felipevzps/dotfiles/blob/main/images/browser.png)
 
 #### obsidian
-![]()
+![](https://github.com/felipevzps/dotfiles/blob/main/images/obsidian.png)
 
 #### zotero
-![]()
+![](https://github.com/felipevzps/dotfiles/blob/main/images/zotero.png)
 
 #### wofi
-![]()
+![](https://github.com/felipevzps/dotfiles/blob/main/images/wofi.png)
+
+#### wlogout
+![](https://github.com/felipevzps/dotfiles/blob/main/images/wlogout.png)
 
 #### lock screen
 ![]()
